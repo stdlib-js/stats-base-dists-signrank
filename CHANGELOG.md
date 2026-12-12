@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`eef749f`](https://github.com/stdlib-js/stdlib/commit/eef749f052ecc232d3a8fc80d2b994ef00c951d1) - **docs:** update description [(#16342)](https://github.com/stdlib-js/stdlib/pull/16342) _(by stdlib-bot)_
 -   [`ad8f864`](https://github.com/stdlib-js/stdlib/commit/ad8f864672ca42594a6d382b0c23e4d9f77e6c52) - **docs:** update descriptions [(#16336)](https://github.com/stdlib-js/stdlib/pull/16336) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
